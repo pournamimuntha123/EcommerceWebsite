@@ -89,9 +89,7 @@ POST	/api/auth/login	User login
 GET	/api/products	Fetch all products
 POST	/api/cart/add	Add item to cart
 GET	/api/orders	Fetch order history
-📸 Screenshots
 
-(Add screenshots of your UI here – Home page, Product Page, Cart, Checkout, etc.)
 
 🎯 Learning Outcomes
 
@@ -101,14 +99,4 @@ Understanding of REST API design and frontend-backend integration
 
 Built and deployed a scalable, modular, and maintainable e-commerce solution
 
-🤝 Contribution
 
-Contributions are welcome! Please open an issue or submit a pull request for improvements.
-
-📧 Contact
-
-Bandi Chiranjeevi
-
-GitHub: https://github.com/chiranjeevibandi
-
-LinkedIn: https://www.linkedin.com/in/chiranjeevibandi/
