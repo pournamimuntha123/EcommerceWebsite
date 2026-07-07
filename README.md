@@ -1,2 +1,0 @@
-# EcommerceWebsite
-EcommerceWebsite description
